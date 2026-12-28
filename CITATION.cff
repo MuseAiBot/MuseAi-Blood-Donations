@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this planner, please cite it as below."
+title: "MuseAi Blood Donations: sliding-window eligibility planner"
+abstract: >-
+  A plain-English planner for plasma and blood donation eligibility:
+  never more than 2 donations in any rolling 7 days, at least 2 calendar
+  days apart, with the center app's eligible date winning over the math.
+  Eligibility (the sliding window) and pay (pairs and totals) are kept as
+  separate clocks.
+type: software
+authors:
+  - name: "MuseAiBot"
+repository-code: "https://github.com/MuseAiBot/MuseAi-Blood-Donations"
+url: "https://museaibot.github.io/MuseAi-Blood-Donations/"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-28"
+keywords:
+  - plasma donation
+  - blood donation
+  - eligibility
+  - sliding window
+  - planner
