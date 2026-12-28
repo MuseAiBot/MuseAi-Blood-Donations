@@ -1,43 +1,43 @@
-# Workflow 1 Receipt — MuseAi-Blood-Donations
+# Workflow 1 receipt: MuseAi-Blood-Donations
 
-Status: **PENDING** — placeholder structure only. No step is claimed done or passing until its evidence is filled in and read back.
+Built 2026-12-28 on MuseAiBot GitHub, Workflow 1, 29 steps, images first, issues last.
+No badges, no capsule-render banners. README images are real committed PNGs.
 
-Repository: https://github.com/MuseAiBot/MuseAi-Blood-Donations
-Pages: https://museaibot.github.io/MuseAi-Blood-Donations/
+| Step | Name | Status | Evidence |
+|---|---|---|---|
+| 1 | Add images to the readme | pass | hero.png + sliding-window.png committed before README (1280x640 real PNGs, verified locally, no badges/banners) |
+| 2 | Create the repo | pass | GET repo full_name=MuseAiBot/MuseAi-Blood-Donations private=False url=https://github.com/MuseAiBot/MuseAi-Blood-Donations (existence 404/404 then created 201 by worker 1) |
+| 3 | Build readme/html/images locally first | pass | README, index.html, images, planner built locally first in hidden_files/repo, privacy scan clean, 23 planner tests pass |
+| 4 | Add a description | pass | PATCH 200; read-back description/homepage match=True/True |
+| 5 | Add tags | pass | PUT topics 200; read-back ['blood-donation', 'eligibility', 'museai', 'planner', 'plasma', 'python', 'receipts', 'sliding-window'] |
+| 6 | Add readme.md with images | pass | README PUT 201; GET /readme 200 |
+| 7 | Add eye catching html | pass | index.html on main GET 200 size=30381 |
+| 8 | Turn on github pages | pass | fresh GET /pages status=built url=https://museaibot.github.io/MuseAi-Blood-Donations/ |
+| 9 | Add LICENSE | pass | GET /license 200 spdx=MIT |
+| 10 | Add CHANGELOG | pass | CHANGELOG.md GET 200 size=1063 |
+| 11 | Add CONTRIBUTING | pass | CONTRIBUTING.md GET 200 size=1580 |
+| 12 | Add CITATION.cff | pass | CITATION.cff GET 200 size=799 |
+| 13 | Pull requests | pass | PATCH 200; squash=True delete_branch_on_merge=True |
+| 14 | Always create at least one pull request | pass | PR #1 https://github.com/MuseAiBot/MuseAi-Blood-Donations/pull/1 merged=True merged_at=2026-12-28T13:12:05Z |
+| 15 | Releases | pass | release https://github.com/MuseAiBot/MuseAi-Blood-Donations/releases/tag/v0.1.0 draft=False |
+| 16 | Security policy | pass | SECURITY.md at root and .github/; GraphQL securityPolicyUrl=https://github.com/MuseAiBot/MuseAi-Blood-Donations/security/policy |
+| 17 | Security advisories | pass | fresh GET /security-advisories list=True count=0 |
+| 18 | Private vulnerability reporting | pass | fresh GET read-back enabled=True |
+| 19 | Dependabot alerts | pass | vulnerability-alerts GET 204 (204=on); automated-security-fixes enabled=True; .github/dependabot.yml committed |
+| 20 | Code scanning alerts | pass | fresh read-back: state=configured languages=['python'] analysis id=2500346022 category=/language:python error='' results=0 |
+| 21 | Secret scanning alerts | pass | secret_scanning=enabled push_protection=enabled alerts GET 200 count=0 |
+| 22 | Discussion, create a discussion | pass | has_discussions=True discussion=https://github.com/MuseAiBot/MuseAi-Blood-Donations/discussions/2 |
+| 23 | Sponsorship box then .github/FUNDING.yml | manual | hasSponsorshipsEnabled=True (set via GraphQL), FUNDING.yml committed with github: [MuseAiBot], but fundingLinks still empty on read-back; sponsor onboarding/propagation needs Git-FED confirmation |
+| 24 | Rulesets, tag rules if needed | pass | rulesets read-back ['Protect release tags'] |
+| 25 | Interaction limits | pass | PUT 200; read-back limit=collaborators_only expires_at=2027-01-04T13:48:31Z |
+| 26 | Packages page if needed | na | No package manifest or publishable artifact in repo tree; release v0.1.0 is the distribution artifact; no dummy package created |
+| 27 | Verify the repo is done | pass | verify gate: advisories list=True PVR enabled=True code-scanning ok=True; failing steps=[]; manual=['23'] na=['26'] |
+| 28 | Add labels | pending | labels/issues created after this receipt update; see final issue |
+| 29 | Issues | pending | labels/issues created after this receipt update; see final issue |
 
-| Step | Item | Status | Evidence (link / read-back) |
-| --- | --- | --- | --- |
-| 1 | Workflow 1 step 1 | pending | |
-| 2 | Workflow 1 step 2 | pending | |
-| 3 | Workflow 1 step 3 | pending | |
-| 4 | Workflow 1 step 4 | pending | |
-| 5 | Workflow 1 step 5 | pending | |
-| 6 | Workflow 1 step 6 | pending | |
-| 7 | Workflow 1 step 7 | pending | |
-| 8 | Workflow 1 step 8 | pending | |
-| 9 | Workflow 1 step 9 | pending | |
-| 10 | Workflow 1 step 10 | pending | |
-| 11 | Workflow 1 step 11 | pending | |
-| 12 | Workflow 1 step 12 | pending | |
-| 13 | Workflow 1 step 13 | pending | |
-| 14 | Workflow 1 step 14 | pending | |
-| 15 | Workflow 1 step 15 | pending | |
-| 16 | Workflow 1 step 16 | pending | |
-| 17 | Private vulnerability reporting enabled — must read back `enabled: true` | pending | |
-| 18 | Private vulnerability reporting read-back confirmed | pending | |
-| 19 | Workflow 1 step 19 | pending | |
-| 20 | Code scanning default setup `state: configured` + CodeQL analysis with empty error, read back | pending | |
-| 21 | Workflow 1 step 21 | pending | |
-| 22 | Workflow 1 step 22 | pending | |
-| 23 | Workflow 1 step 23 | pending | |
-| 24 | Workflow 1 step 24 | pending | |
-| 25 | Workflow 1 step 25 | pending | |
-| 26 | Workflow 1 step 26 | pending | |
-| 27 | Verify gate — must FAIL if step 17/18 or 20 read-backs are wrong; runs before labels and issues | pending | |
-| 28 | Labels created (after verify gate) | pending | |
-| 29 | Issues created (after verify gate) | pending | |
-
-## Notes
-
-- Fill each row with a real link or read-back value; a 200/204 response alone is not proof.
-- Do not mark the receipt PASS until every row carries evidence and step 27 passes.
+Links:
+- Repository: https://github.com/MuseAiBot/MuseAi-Blood-Donations
+- Pages: https://museaibot.github.io/MuseAi-Blood-Donations/
+- Pull request: https://github.com/MuseAiBot/MuseAi-Blood-Donations/pull/1
+- Release: https://github.com/MuseAiBot/MuseAi-Blood-Donations/releases/tag/v0.1.0
+- Discussion: https://github.com/MuseAiBot/MuseAi-Blood-Donations/discussions/2
