@@ -458,3 +458,4 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+# Planner version: 0.1.0 (2026-12-28)
