@@ -2,6 +2,7 @@
 
 Built 2026-12-28 on MuseAiBot GitHub, Workflow 1, 29 steps, images first, issues last.
 No badges, no capsule-render banners. README images are real committed PNGs.
+Planner tests: 23 run, OK. Pages and both images verified HTTP 200 live.
 
 | Step | Name | Status | Evidence |
 |---|---|---|---|
@@ -32,12 +33,15 @@ No badges, no capsule-render banners. README images are real committed PNGs.
 | 25 | Interaction limits | pass | PUT 200; read-back limit=collaborators_only expires_at=2027-01-04T13:48:31Z |
 | 26 | Packages page if needed | na | No package manifest or publishable artifact in repo tree; release v0.1.0 is the distribution artifact; no dummy package created |
 | 27 | Verify the repo is done | pass | verify gate: advisories list=True PVR enabled=True code-scanning ok=True; failing steps=[]; manual=['23'] na=['26'] |
-| 28 | Add labels | pending | labels/issues created after this receipt update; see final issue |
-| 29 | Issues | pending | labels/issues created after this receipt update; see final issue |
+| 28 | Add labels | pass | labels read-back ['accessibility', 'bug', 'documentation', 'donation', 'duplicate', 'eligibility', 'enhancement', 'good first issue', 'help wanted', 'invalid', 'question', 'receipt', 'schedule', 'wontfix', 'workflow-1'] |
+| 29 | Issues | pass | issue #3 https://github.com/MuseAiBot/MuseAi-Blood-Donations/issues/3 created after labels |
 
 Links:
 - Repository: https://github.com/MuseAiBot/MuseAi-Blood-Donations
-- Pages: https://museaibot.github.io/MuseAi-Blood-Donations/
+- Pages: https://museaibot.github.io/MuseAi-Blood-Donations/ (HTTP 200, 30381 bytes)
+- Hero image: https://museaibot.github.io/MuseAi-Blood-Donations/images/hero.png (HTTP 200, 56323 bytes)
+- Sliding window image: https://museaibot.github.io/MuseAi-Blood-Donations/images/sliding-window.png (HTTP 200, 71847 bytes)
 - Pull request: https://github.com/MuseAiBot/MuseAi-Blood-Donations/pull/1
 - Release: https://github.com/MuseAiBot/MuseAi-Blood-Donations/releases/tag/v0.1.0
 - Discussion: https://github.com/MuseAiBot/MuseAi-Blood-Donations/discussions/2
+- Issue: https://github.com/MuseAiBot/MuseAi-Blood-Donations/issues/3
